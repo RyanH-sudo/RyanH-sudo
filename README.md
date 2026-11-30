@@ -25,20 +25,20 @@ ships as one self-contained Windows program that runs on a server for a whole en
 on the servers it looks after. It is private company software, so the case study describes its architecture and
 method without its source, and the film shows the released program working an estate that does not exist.
 
-**v9.0.2 is the current release (November 20, 2026).** v9 is a rebuild on one schema, built and measured against a
+**v9.0.3 is the current release (November 30, 2026).** v9 is a rebuild on one schema, built and measured against a
 real estate of 189 captured servers, 48 client organizations and 37 firewalls. I designed it, built it and released it.
 Everything it does is laid out in the case study's [capability map](https://ryanh-sudo.github.io/ninjatoolkit-case-study/case-study/#11-the-capability-map).
 
 | | |
 |---|---|
-| **Code** | 139,481 lines of Python in eleven layers whose imports go one way; 32,354 lines of JavaScript; a 4,165-line PowerShell collector |
-| **Tests** | 6,145 passing in 670 files, 17 standing verification harnesses, a five-part release gate |
+| **Code** | 140,405 lines of Python in eleven layers whose imports go one way; 32,542 lines of JavaScript; a 4,165-line PowerShell collector |
+| **Tests** | 6,215 passing in 678 files, 17 standing verification harnesses, a five-part release gate |
 | **Deterministic checks** | 179: 117 for servers, 52 in the firewall engine, 10 on a Firebox's own settings, certificates and reach, mapped to the 287 controls of NIST SP 800-53 Rev 5 Moderate and to CSF 2.0 |
 | **Models** | Claude Opus 5.5 with Opus 5 as fallback, GLiNER 2.5 running locally, a hosted calibrated decision model |
 | **Load** | 80,161 requests through 2 hours 40 minutes with no error; fifty agents for an hour with no batch lost |
 | **AI output held to facts** | 318 of 318 audit fields kept by code's check of what the model wrote; a Job's documents held to its facts the same way |
 | **Firewall coverage** | Every one of 1,923 value-carrying element paths in 54 exports accounted for by a trace of the code: 1,531 read, 23 secrets never shown, 369 out of scope with reasons |
-| **History** | 6,546 commits since March 2026, 63 version tags, 111 numbered design decisions |
+| **History** | 6,585 commits since March 2026, 64 version tags, 112 numbered design decisions |
 
 **Under the hood**
 
@@ -108,10 +108,12 @@ Everything it does is laid out in the case study's [capability map](https://ryan
 - **A release process that finds its own defects.** The evening v9.0.0 shipped I ran it end to end with the real
   model on an invented estate. That run, and filming the fixed build, found four defects that 6,092 passing tests had not. Each was fixed with a
   test that fails on v9.0.0, and v9.0.1 shipped the next morning. Filming v9.0.1 found one more and checking its
-  documents two more; v9.0.2 fixed all three the day after, with the firewall pillar completed.
+  documents two more; v9.0.2 fixed all three the day after, with the firewall pillar completed. Ten days later the
+  shipped build was reviewed end to end and the candidate again before it shipped; v9.0.3 carries what both found.
 
 | Release | Date | What changed |
 |---|---|---|
+| v9.0.3 | November 30, 2026 | What two reviews of the shipped program found, fixed: nothing false on a screen, the main buttons working with the AI off, a fix followed from its gate to its proof, both audits saying every value in words |
 | v9.0.2 | November 20, 2026 | The firewall pillar completed (every export path accounted for, zones as networks, every finding on the page); a Job's documents held to its facts; pages that see a new audit and a new export without a restart |
 | v9.0.1 | November 19, 2026 | Four defects found by running v9.0.0 for real, fixed and proved in the built program |
 | v9.0.0 | November 18, 2026 | A rebuild: one program on one schema, agents, a standing watch, one loop from a first read to a gated fix, both audits written by the model and checked by code |
