@@ -12,7 +12,7 @@ IMPACT North America in Nashville, October 2026. The winning submission is a sep
 
 ---
 
-### Flagship: NinjaToolKit v9
+### Flagship: NinjaToolKit One
 
 **A model reads the whole server. Code holds it to the evidence. An engineer decides every change.**
 
@@ -25,9 +25,8 @@ ships as one self-contained Windows program that runs on a server for a whole en
 on the servers it looks after. It is private company software, so the case study describes its architecture and
 method without its source, and the film shows the released program working an estate that does not exist.
 
-**v9.0.4 is the current release (December 9, 2026).** v9 is a rebuild on one schema, built and measured against a
-real estate of 189 captured servers, 48 client organizations and 37 firewalls. I designed it, built it and released it.
-Everything it does is laid out in the case study's [capability map](https://ryanh-sudo.github.io/ninjatoolkit-case-study/case-study/#11-the-capability-map).
+**NinjaToolKit One 1.0.0 is the current release (December 29, 2026).** I designed it, built it with AI and released it.
+How it works stands in [the case study](https://ryanh-sudo.github.io/ninjatoolkit-case-study/), in twenty-three chapters and a film.
 
 | | |
 |---|---|
@@ -86,7 +85,7 @@ Everything it does is laid out in the case study's [capability map](https://ryan
   simulator says which rule really answers each service. Policies carry Policy Manager's own numbers, because 1,428 of
   1,505 sit at a different position in the file. Every element path of 54 exports that carries a value is accounted
   for by a trace of the program's own code, and v9 raises every one of the previous engine's 1,124 faults on the same
-  37 firewalls with the same check, severity and words.
+  every firewall with the same check, severity and words.
 - **Causes weighed in code.** Inside a diagnosis, a belief over a family's causes and "other" is updated by Bayes'
   rule as each observation arrives, a model's reading entering only as soft evidence at its calibrated probability.
   The next check is the one with the most expected information for its cost, and a cause is confirmed only on a real
