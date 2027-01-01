@@ -25,7 +25,7 @@ ships as one self-contained Windows program that runs on a server for a whole en
 on the servers it looks after. It is private company software, so the case study describes its architecture and
 method without its source, and the film shows the released program working an estate that does not exist.
 
-**NinjaToolKit One 1.0.0 is the current release (December 29, 2026).** I designed it, built it with AI and released it.
+**NinjaToolKit One 1.0.1 is the current release (January 1, 2027).** I designed it, built it with AI and released it.
 How it works stands in [the case study](https://ryanh-sudo.github.io/ninjatoolkit-case-study/), in twenty-three chapters and a film.
 
 | | |
